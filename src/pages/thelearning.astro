@@ -1,0 +1,446 @@
+---
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+
+const page = {
+  title: "The Learning Journey | Yogesh Gore",
+  description: "Discover transformative learning experiences with Yogesh Gore. Master meditation, manifestation, and personal growth through structured courses and guided programs.",
+  url: "https://yogeshgore.com/the-learning",
+};
+---
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{page.title}</title>
+    <meta name="description" content={page.description} />
+    <meta name="keywords" content="Yogesh Gore, meditation courses, learning, personal development, law of attraction, transformation" />
+    <link rel="canonical" href={page.url} />
+    <meta property="og:title" content={page.title} />
+    <meta property="og:description" content={page.description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={page.url} />
+    <meta property="og:image" content="https://storage.googleapis.com/forge-sites/be8311c1ab32c6f597e1da6711d7a3325060bab51c3678b77796f7e7148cc953.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={page.title} />
+    <meta name="twitter:description" content={page.description} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Manrope:wght@400;500;600&family=Cinzel+Decorative:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/src/styles/styles.css" />
+  </head>
+  <body>
+    <Navbar />
+
+    <!-- Hero Section -->
+    <section class="learning-hero">
+      <div class="hero-content">
+        <h1>Your Learning Journey Begins Here</h1>
+        <p class="hero-subtitle">Transform your life through proven meditation, manifestation, and personal growth programs</p>
+      </div>
+    </section>
+
+    <!-- About Learning -->
+    <section class="learning-about">
+      <div class="section-container">
+        <h2>Why Choose Our Learning Programs</h2>
+        <p>
+          Over the past decade, I've developed comprehensive programs that combine ancient wisdom with modern techniques. 
+          Whether you're a beginner seeking peace or an advanced practitioner ready for deeper transformation, 
+          there's a learning path tailored for you.
+        </p>
+      </div>
+    </section>
+
+    <!-- Learning Paths -->
+    <section class="learning-paths">
+      <div class="section-container">
+        <h2>Your Learning Path</h2>
+        <div class="paths-grid">
+          <div class="path-card">
+            <div class="path-icon">
+              <i class="fas fa-seedling"></i>
+            </div>
+            <h3>Beginner's Path</h3>
+            <p>Start your journey with foundational meditation and stress-relief techniques. Perfect for those new to transformation work.</p>
+            <ul>
+              <li><i class="fas fa-check-circle"></i> Basic meditation practices</li>
+              <li><i class="fas fa-check-circle"></i> Stress management</li>
+              <li><i class="fas fa-check-circle"></i> Mindful breathing</li>
+              <li><i class="fas fa-check-circle"></i> Daily routine building</li>
+            </ul>
+            <a href="#courses" class="path-btn">Start Here</a>
+          </div>
+
+          <div class="path-card featured">
+            <div class="path-badge">Most Popular</div>
+            <div class="path-icon">
+              <i class="fas fa-tree"></i>
+            </div>
+            <h3>Growth Path</h3>
+            <p>Expand your practice with manifestation techniques and deeper understanding of the law of attraction.</p>
+            <ul>
+              <li><i class="fas fa-check-circle"></i> Advanced meditation</li>
+              <li><i class="fas fa-check-circle"></i> Manifestation mastery</li>
+              <li><i class="fas fa-check-circle"></i> Goal achievement</li>
+              <li><i class="fas fa-check-circle"></i> Energy alignment</li>
+            </ul>
+            <a href="#courses" class="path-btn">Continue Journey</a>
+          </div>
+
+          <div class="path-card">
+            <div class="path-icon">
+              <i class="fas fa-mountain"></i>
+            </div>
+            <h3>Mastery Path</h3>
+            <p>Reach the pinnacle of transformation with advanced techniques and personalized guidance.</p>
+            <ul>
+              <li><i class="fas fa-check-circle"></i> Deep energy work</li>
+              <li><i class="fas fa-check-circle"></i> Advanced manifestation</li>
+              <li><i class="fas fa-check-circle"></i> One-on-one coaching</li>
+              <li><i class="fas fa-check-circle"></i> Master certification</li>
+            </ul>
+            <a href="#coaching" class="path-btn">Achieve Mastery</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Learning Benefits -->
+    <section class="learning-benefits">
+      <div class="section-container">
+        <h2>What Makes Our Learning Special</h2>
+        <div class="benefits-grid">
+          <div class="benefit-item">
+            <div class="benefit-icon"><i class="fas fa-users"></i></div>
+            <h3>Community Support</h3>
+            <p>Join thousands of like-minded individuals on the same journey</p>
+          </div>
+          <div class="benefit-item">
+            <div class="benefit-icon"><i class="fas fa-clock"></i></div>
+            <h3>Flexible Schedule</h3>
+            <p>Learn at your own pace, when it fits your life</p>
+          </div>
+          <div class="benefit-item">
+            <div class="benefit-icon"><i class="fas fa-chart-line"></i></div>
+            <h3>Proven Results</h3>
+            <p>10,000+ lives transformed through these methods</p>
+          </div>
+          <div class="benefit-item">
+            <div class="benefit-icon"><i class="fas fa-headset"></i></div>
+            <h3>Ongoing Guidance</h3>
+            <p>Get support whenever you need it</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="learning-cta">
+      <div class="section-container">
+        <h2>Ready to Begin Your Transformation?</h2>
+        <p>Choose your path and start your journey today</p>
+        <div class="cta-buttons">
+          <a href="#courses" class="btn-primary">View All Courses</a>
+          <a href="#webinars" class="btn-secondary">Join Free Webinar</a>
+        </div>
+      </div>
+    </section>
+
+    <Footer />
+  </body>
+</html>
+
+<style>
+  /* Learning Hero */
+  .learning-hero {
+    min-height: 50vh;
+    background: linear-gradient(135deg, #2D1B4E 0%, #4A2C7D 50%, #6B46C1 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 160px 60px 80px;
+    position: relative;
+    overflow: hidden;
+  }
+  .learning-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><circle cx="200" cy="200" r="3" fill="rgba(255,215,0,0.3)"/><circle cx="500" cy="150" r="2" fill="rgba(255,215,0,0.2)"/><circle cx="800" cy="300" r="4" fill="rgba(255,215,0,0.3)"/><circle cx="300" cy="600" r="3" fill="rgba(255,215,0,0.2)"/><circle cx="700" cy="700" r="2" fill="rgba(255,215,0,0.3)"/><circle cx="100" cy="800" r="3" fill="rgba(255,215,0,0.2)"/></svg>');
+    opacity: 0.6;
+    animation: sparkle 8s infinite;
+  }
+  .learning-hero h1 {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 56px;
+    font-weight: 900;
+    color: #FFD700;
+    margin-bottom: 24px;
+    text-shadow: 0 0 30px rgba(255,215,0,0.3);
+  }
+  .learning-hero .hero-subtitle {
+    font-size: 22px;
+    color: #E8D4FF;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  /* Learning About */
+  .learning-about {
+    background: #fff;
+    padding: 120px 60px;
+  }
+  .learning-about h2 {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 48px;
+    color: #4A2C7D;
+    text-align: center;
+    margin-bottom: 32px;
+  }
+  .learning-about p {
+    font-size: 20px;
+    line-height: 1.8;
+    color: #555;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  /* Learning Paths */
+  .learning-paths {
+    background: linear-gradient(135deg, #4A2C7D 0%, #6B46C1 100%);
+    padding: 120px 60px;
+    color: #fff;
+  }
+  .learning-paths h2 {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 48px;
+    color: #FFD700;
+    text-align: center;
+    margin-bottom: 60px;
+  }
+  .paths-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+  }
+  .path-card {
+    background: rgba(255,255,255,0.05);
+    padding: 40px;
+    border-radius: 20px;
+    border: 2px solid rgba(255,215,0,0.2);
+    text-align: center;
+    position: relative;
+    transition: all 0.3s ease;
+  }
+  .path-card.featured {
+    border-color: rgba(255,215,0,0.6);
+    background: rgba(255,215,0,0.05);
+  }
+  .path-card:hover {
+    transform: translateY(-10px);
+    border-color: rgba(255,215,0,0.8);
+    box-shadow: 0 15px 50px rgba(255,215,0,0.3);
+  }
+  .path-badge {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+    color: #4A2C7D;
+    padding: 8px 24px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 14px;
+    text-transform: uppercase;
+  }
+  .path-icon {
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(135deg, rgba(255,215,0,0.2) 0%, rgba(255,165,0,0.1) 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 24px;
+  }
+  .path-icon i {
+    font-size: 50px;
+    color: #FFD700;
+  }
+  .path-card h3 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 16px;
+  }
+  .path-card p {
+    color: rgba(255,255,255,0.8);
+    margin-bottom: 24px;
+    line-height: 1.6;
+  }
+  .path-card ul {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    margin-bottom: 32px;
+  }
+  .path-card ul li {
+    color: rgba(255,255,255,0.9);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .path-card ul li i {
+    color: #FFD700;
+    font-size: 18px;
+  }
+  .path-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+    color: #4A2C7D;
+    padding: 16px 32px;
+    border-radius: 30px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s;
+    box-shadow: 0 6px 30px rgba(255,215,0,0.4);
+  }
+  .path-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 40px rgba(255,215,0,0.6);
+  }
+
+  /* Learning Benefits */
+  .learning-benefits {
+    background: #fff;
+    padding: 120px 60px;
+  }
+  .learning-benefits h2 {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 48px;
+    color: #4A2C7D;
+    text-align: center;
+    margin-bottom: 60px;
+  }
+  .benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+  }
+  .learning-benefits .benefit-item {
+    background: linear-gradient(135deg, rgba(255,215,0,0.1) 0%, rgba(255,165,0,0.05) 100%);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    border: 2px solid rgba(255,215,0,0.3);
+    transition: all 0.3s ease;
+  }
+  .learning-benefits .benefit-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 40px rgba(255,215,0,0.3);
+    border-color: rgba(255,215,0,0.6);
+  }
+  .learning-benefits .benefit-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, rgba(255,215,0,0.2) 0%, rgba(255,165,0,0.1) 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+  }
+  .learning-benefits .benefit-icon i {
+    font-size: 40px;
+    color: #FFD700;
+  }
+  .learning-benefits .benefit-item h3 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #4A2C7D;
+    margin-bottom: 12px;
+  }
+  .learning-benefits .benefit-item p {
+    color: #666;
+    line-height: 1.6;
+  }
+
+  /* Learning CTA */
+  .learning-cta {
+    background: linear-gradient(135deg, #4A2C7D 0%, #6B46C1 100%);
+    padding: 120px 60px;
+    text-align: center;
+  }
+  .learning-cta h2 {
+    font-family: 'Cinzel Decorative', serif;
+    font-size: 48px;
+    color: #FFD700;
+    margin-bottom: 16px;
+  }
+  .learning-cta p {
+    font-size: 22px;
+    color: #E8D4FF;
+    margin-bottom: 48px;
+  }
+  .cta-buttons {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  /* Responsive */
+  @media (max-width: 1024px) {
+    .paths-grid, .benefits-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  @media (max-width: 768px) {
+    .learning-hero {
+      padding: 120px 24px 60px;
+    }
+    .learning-hero h1 {
+      font-size: 36px;
+    }
+    .learning-hero .hero-subtitle {
+      font-size: 18px;
+    }
+    .learning-about, .learning-paths, .learning-benefits, .learning-cta {
+      padding: 80px 24px;
+    }
+    .learning-about h2, .learning-paths h2, .learning-benefits h2, .learning-cta h2 {
+      font-size: 36px;
+    }
+    .paths-grid {
+      grid-template-columns: 1fr;
+    }
+    .benefits-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .cta-buttons {
+      flex-direction: column;
+    }
+    .cta-buttons .btn-primary,
+    .cta-buttons .btn-secondary {
+      width: 100%;
+    }
+  }
+  @media (max-width: 480px) {
+    .benefits-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+

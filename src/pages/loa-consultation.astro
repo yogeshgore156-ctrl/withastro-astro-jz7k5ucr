@@ -1,0 +1,575 @@
+---
+const page = {
+  title: "Law of Attraction 1-on-1 Consultation | Manifestation Coach",
+  description: "Book your personalized Law of Attraction session and learn to manifest abundance, success, and peace through energy alignment.",
+};
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{page.title}</title>
+  <meta name="description" content={page.description} />
+  <meta name="keywords" content="Law of Attraction, manifestation, energy coaching, 1-on-1 consultation, personal growth" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Manrope:wght@400;500;600&family=Cinzel+Decorative:wght@400;700;900&display=swap" rel="stylesheet">
+ 
+  <style>
+    body{margin:0;font-family:'Inter',sans-serif;color:#222;background:#fff;line-height:1.6;}
+    h1,h2,h3,h4{font-family:'Playfair Display',serif;}
+    a{text-decoration:none;color:inherit;}
+    img{max-width:100%;border-radius:10px;}
+    .container{width:90%;max-width:1200px;margin:auto;}
+    .btn{border:none;padding:14px 22px;border-radius:8px;font-weight:600;cursor:pointer;font-size:15px;}
+    .btn-primary{background:#a4161a;color:#fff;}
+    .btn-secondary{background:#f3f3f3;color:#111;}
+    section{padding:70px 0;}
+    @media(max-width:900px){section{padding:50px 0;}}
+    
+    /* Header */
+    header{background:#8b0000;color:#fff;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;}
+    header img{height:42px;}
+    .book-btn{background:#fff;color:#8b0000;font-weight:600;border:none;border-radius:8px;padding:10px 18px;cursor:pointer;transition:.3s;}
+    .book-btn:hover{background:#ffecec;}
+    
+    /* Hero */
+    .hero{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:60px 5%;}
+    .hero-text{flex:1 1 480px;padding-right:30px;}
+    .hero-text h1{font-size:42px;color:#800000;margin-bottom:10px;}
+    .hero-text h2{font-size:30px;margin-bottom:20px;}
+    .hero-text p{margin-bottom:18px;font-size:16px;color:#333;}
+    .hero-image{flex:1 1 420px;text-align:center;}
+    .hero-image img{box-shadow:0 10px 20px rgba(0,0,0,0.15);}
+    .price{font-size:20px;color:#800000;font-weight:700;margin:10px 0;}
+    .buttons{display:flex;flex-wrap:wrap;gap:14px;margin-top:16px;}
+    @media(max-width:900px){.hero{flex-direction:column;text-align:center;}.hero-text{padding-right:0;}.buttons{justify-content:center;}}
+    
+    /* Offer Bar */
+    .offer-bar{background:#ffb3b3;text-align:center;padding:10px;font-weight:600;color:#800000;}
+    
+    /* Authority Section */
+    .authority{background:#fff4f4;text-align:center;padding:70px 0;}
+    .authority h2{color:#800000;margin-bottom:30px;font-size:28px;}
+    .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;justify-items:center;}
+    .stat{background:#fff;border-radius:12px;padding:30px 20px;box-shadow:0 5px 12px rgba(0,0,0,0.05);width:90%;max-width:300px;}
+    .stat h3{color:#a4161a;font-size:30px;margin-bottom:8px;}
+    .stat p{color:#444;font-size:15px;}
+    @media(max-width:768px){.stats-grid{grid-template-columns:repeat(2,1fr);}}
+    
+    /* Video */
+    .video-section{text-align:center;}
+    .video-section iframe{width:100%;max-width:700px;height:380px;border-radius:12px;box-shadow:0 5px 15px rgba(0,0,0,0.15);}
+    
+    /* Learn Section */
+    .learn-section{text-align:center;background:#fff;}
+    .learn-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px;margin-top:30px;}
+    .learn-card{background:#fff4f4;border-radius:10px;padding:22px;box-shadow:0 4px 10px rgba(0,0,0,0.05);}
+    .learn-card i{font-size:38px;color:#a4161a;margin-bottom:10px;}
+    
+    /* Story */
+    .story{background:#ffecec;text-align:center;}
+    .story p{max-width:800px;margin:auto;font-size:16px;color:#444;}
+    
+    /* Bonus Section */
+    .bonus-section{background:linear-gradient(135deg,#fff0f0 0%,#ffecec 100%);padding:80px 0;text-align:center;position:relative;overflow:hidden;}
+    .bonus-title{font-family:'Playfair Display',serif;color:#800000;font-size:32px;margin-bottom:10px;}
+    .bonus-subtitle{color:#444;font-size:16px;margin-bottom:50px;}
+    .bonus-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px;justify-items:center;}
+    .bonus-card{background:rgba(255,255,255,0.7);backdrop-filter:blur(12px);border-radius:16px;padding:30px 20px;max-width:280px;box-shadow:0 6px 15px rgba(0,0,0,0.08);transition:all .3s ease;}
+    .bonus-card:hover{transform:translateY(-6px);box-shadow:0 10px 25px rgba(0,0,0,0.12);}
+    .icon-wrap{width:70px;height:70px;background:radial-gradient(circle,#ffb3b3 0%,#a4161a 90%);border-radius:50%;display:flex;justify-content:center;align-items:center;margin:0 auto 18px;animation:glow 2s infinite alternate;}
+    .icon-wrap i{color:#fff;font-size:28px;}
+    .bonus-card h3{color:#800000;font-size:18px;margin-bottom:10px;}
+    .bonus-card p{color:#333;font-size:15px;line-height:1.5;}
+    @keyframes glow{from{box-shadow:0 0 10px #ffb3b3;}to{box-shadow:0 0 20px #a4161a;}}
+    
+    /* CTA Section */
+    .bonus-cta{background:#a4161a;color:#fff;padding:30px 20px;border-radius:16px;margin-top:60px;box-shadow:0 8px 20px rgba(164,22,26,0.25);}
+    .bonus-cta h3{font-size:20px;margin-bottom:20px;}
+    .bonus-btn{background:#fff;color:#a4161a;border:none;padding:14px 34px;font-weight:700;font-size:16px;border-radius:10px;cursor:pointer;transition:all .3s ease;}
+    .bonus-btn:hover{background:#ffb3b3;color:#800000;}
+    @media(max-width:768px){.bonus-section{padding:60px 0;}.bonus-title{font-size:26px;}}
+    
+    /* Testimonials */
+    .testimonials{background:#fff4f4;}
+    .testimonial-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;}
+    .testimonial{background:#fff;padding:20px;border-radius:10px;box-shadow:0 4px 10px rgba(0,0,0,0.05);}
+    .testimonial img{width:70px;height:70px;border-radius:50%;object-fit:cover;border:3px solid #a4161a;margin-bottom:10px;}
+    .testimonial strong{color:#800000;}
+    
+    /* Affirmation Bar */
+    .affirmation-bar{background:linear-gradient(90deg,#000,#3b0000);color:#ffdfdf;padding:12px 0;font-weight:500;font-size:15px;text-transform:uppercase;overflow:hidden;border-top:2px solid #ffb3b3;border-bottom:2px solid #a4161a;}
+    .affirmation-bar .marquee{display:inline-block;white-space:nowrap;animation:moveAffirm 25s linear infinite;}
+    @keyframes moveAffirm{from{transform:translateX(100%);}to{transform:translateX(-100%);}}
+    
+    /* Pricing */
+    .pricing{text-align:center;}
+    .price-box{background:#fff;border:2px solid #a4161a;padding:30px;border-radius:12px;max-width:420px;margin:0 auto;box-shadow:0 6px 18px rgba(0,0,0,0.05);}
+    .price-amount{font-size:44px;color:#a4161a;font-weight:700;}
+    .guarantee{margin-top:20px;font-size:14px;color:#333;}
+    .secure-icons img{width:40px;margin:8px;}
+    
+    /* Energy Flow Hero */
+    .energy-flow-hero{position:relative;height:100vh;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;background:radial-gradient(circle at center,#200018 0%,#000 100%);}
+    #energyCanvas{position:absolute;top:0;left:0;width:100%;height:100%;z-index:0;}
+    .energy-overlay{position:absolute;top:0;left:0;width:100%;height:100%;background:radial-gradient(circle,rgba(164,22,26,0.3),rgba(0,0,0,0.85));z-index:1;}
+    .energy-content{position:relative;z-index:2;max-width:850px;padding:0 20px;animation:fadeUp 1.2s ease forwards;}
+    .energy-person{width:150px;border-radius:50%;box-shadow:0 0 25px rgba(255,255,255,0.3);margin-top:15px;}
+    .energy-content h1{font-family:'Playfair Display',serif;font-size:42px;font-weight:700;margin-bottom:18px;}
+    .energy-content p{font-size:18px;line-height:1.6;margin-bottom:30px;color:#f9f9f9;}
+    .btn-energy{background:#a4161a;color:#fff;border:none;padding:15px 36px;border-radius:10px;font-weight:700;font-size:17px;cursor:pointer;transition:all 0.3s ease;box-shadow:0 4px 15px rgba(255,200,200,0.3);}
+    .btn-energy:hover{background:#fff;color:#a4161a;box-shadow:0 8px 25px rgba(255,200,200,0.5);}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:translateY(0);}}
+    @media(max-width:768px){.energy-content h1{font-size:30px;}.energy-content p{font-size:16px;}.energy-person{width:160px;margin-bottom:20px;}.btn-energy{padding:12px 28px;font-size:15px;}}
+    
+    
+    /* Fixed CTA */
+    .fixed-cta{position:fixed;bottom:0;left:0;width:100%;background:#a4161a;color:#fff;display:flex;justify-content:center;align-items:center;gap:12px;padding:12px 10px;font-weight:600;font-size:16px;animation:slideUp .8s ease-in;z-index:98;flex-wrap:wrap;}
+    @keyframes slideUp{from{transform:translateY(100%);}to{transform:translateY(0);}}
+    .fixed-cta button{background:#fff;color:#a4161a;border:none;border-radius:6px;padding:8px 16px;font-weight:600;cursor:pointer;transition:.3s;}
+    .fixed-cta button:hover{background:#ffecec;}
+    
+    /* Benefits Modern */
+    .benefits-modern{background:linear-gradient(135deg,#ffe0e0 0%,#fff4f4 100%);padding:80px 0;text-align:center;position:relative;overflow:hidden;}
+    .section-title{font-family:'Playfair Display',serif;font-size:32px;color:#800000;margin-bottom:10px;}
+    .subtitle{font-size:16px;color:#444;margin-bottom:50px;}
+    .benefits-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px;justify-items:center;}
+    .benefit-box{background:rgba(255,255,255,0.75);border-radius:16px;padding:30px 25px;backdrop-filter:blur(10px);box-shadow:0 6px 18px rgba(0,0,0,0.08);transition:all 0.35s ease;max-width:320px;}
+    .benefit-box:hover{transform:translateY(-8px);box-shadow:0 10px 25px rgba(0,0,0,0.15);}
+    
+    /* Comparison */
+    .comparison{background:linear-gradient(135deg,#fff0f0 0%,#ffecec 100%);padding:80px 0;text-align:center;}
+    .compare-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:40px;align-items:start;}
+    .compare-box{background:#fff;border-radius:16px;box-shadow:0 5px 15px rgba(0,0,0,0.08);padding:30px 25px;transition:all 0.3s ease;}
+    .compare-box:hover{transform:translateY(-8px);box-shadow:0 10px 25px rgba(0,0,0,0.12);}
+    .compare-box h3{color:#800000;font-size:20px;margin-bottom:20px;display:flex;align-items:center;justify-content:center;gap:8px;}
+    .compare-box ul{list-style:none;text-align:left;padding-left:0;}
+    .compare-box li{font-size:15px;color:#333;margin-bottom:10px;display:flex;align-items:center;gap:10px;}
+    .compare-box.with-loa{border-top:5px solid #a4161a;}
+    .compare-box.without-loa{border-top:5px solid #999;background:#f9f9f9;}
+    .compare-box.with-loa i.fa-check-circle{color:#28a745;}
+    .compare-box.without-loa i.fa-times-circle{color:#d9534f;}
+    @media(max-width:768px){.comparison{padding:60px 0;}.compare-box h3{font-size:18px;}}
+    
+    /* 🌟 1-on-1 Call Hero Section CSS */
+
+/* 🎬 Hero Background with Animation */
+.loa-hero-animated {
+  position: relative;
+  background: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80')
+    center/cover no-repeat;
+  height: 90vh;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+  animation: bgZoom 18s ease-in-out infinite alternate;
+}
+
+/* 🔲 Dark Gradient Overlay */
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.6), rgba(120, 0, 0, 0.5));
+  z-index: 1;
+}
+
+/* 🧠 Text Container */
+.hero-text-container {
+  position: relative;
+  z-index: 2;
+  max-width: 850px;
+  padding: 0 10px;
+}
+
+/* ✨ Headline Text */
+.hero-text-container h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+/* 💬 Subheading Text */
+.hero-text-container p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #f2f2f2;
+  margin-bottom: 35px;
+}
+
+/* 🔘 Call-to-Action Button */
+.hero-btn {
+  background: #a4161a;
+  color: #fff;
+  border: none;
+  padding: 16px 36px;
+  font-size: 18px;
+  font-weight: 700;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+}
+.hero-btn:hover {
+  background: #fff;
+  color: #a4161a;
+  box-shadow: 0 6px 20px rgba(164, 22, 26, 0.3);
+}
+
+/* 🌌 Background Zoom Animation */
+@keyframes bgZoom {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.1);
+  }
+}
+
+/* ✨ Fade-In Animation */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 1.2s ease forwards;
+}
+.fade-in-delay {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 1.4s ease forwards;
+  animation-delay: 0.3s;
+}
+.fade-in-btn {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 1.6s ease forwards;
+  animation-delay: 0.6s;
+}
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 768px) {
+  .loa-hero-animated {
+    height: 80vh;
+    padding: 80px 0;
+  }
+  .hero-text-container h1 {
+    font-size: 28px;
+  }
+  .hero-text-container p {
+    font-size: 16px;
+  }
+  .hero-btn {
+    font-size: 16px;
+    padding: 14px 28px;
+  }
+}
+
+    /* Footer */
+    footer{background:#4b0000;color:#fff;text-align:center;padding:25px;font-size:14px;}
+    @media(max-width:768px){.benefits-modern{padding:60px 0;}.section-title{font-size:26px;}}
+  </style>
+</head>
+
+<body>
+  <div class="offer-bar">
+    🔥 Limited-Time Offer: Get your 1-on-1 Law of Attraction Session @ ₹999 Only – Offer Ends Soon!
+  </div>
+
+  <section class="energy-flow-hero">
+    <canvas id="energyCanvas"></canvas>
+    <div class="energy-overlay"></div>
+    <div class="energy-content">
+      <h1>Feel the Flow of the Universe Within You</h1>
+      <p>Experience the vibration of abundance and align your energy with the Law of Attraction through 1-on-1 personalized coaching.</p>
+      <button class="btn-energy" onclick="window.location.href='/book'">
+        Book Your Session Now ✨
+      </button>
+      <img src="https://i.postimg.cc/rynZzhW7/Chat-GPT-Image-Nov-2-2025-08-20-24-PM-2.jpg" alt="Coach" class="energy-person">
+    </div>
+  </section>
+
+  <section class="authority">
+    <div class="container">
+      <h2>Trusted by Thousands</h2>
+      <div class="stats-grid">
+        <div class="stat"><h3>10+ Years</h3><p>Experience in Manifestation Coaching</p></div>
+        <div class="stat"><h3>5000+</h3><p>Students Trained Worldwide</p></div>
+        <div class="stat"><h3>4.9★</h3><p>Average Client Rating</p></div>
+        <div class="stat"><h3>20+</h3><p>Workshops & Retreats Conducted</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="affirmation-bar">
+    <div class="marquee">
+      <span>💫 I am attracting abundance | ❤️ I am aligned with love & positivity | 💰 Money flows easily to me | 🌠 My energy creates miracles | 🌎 I am the magnet of success</span>
+    </div>
+  </div>
+
+  <section class="video-section">
+    <div class="container">
+      <h2>Meet Your Coach</h2>
+      <p>Watch this short video to understand how I help people manifest their dream lives through energy and mindset transformation.</p>
+      <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <section class="learn-section">
+    <div class="container">
+      <h2>What You'll Learn in the Session</h2>
+      <div class="learn-grid">
+        <div class="learn-card"><i class="fas fa-brain"></i><h3>Mindset Reprogramming</h3><p>Clear limiting beliefs and install powerful thoughts.</p></div>
+        <div class="learn-card"><i class="fas fa-magnet"></i><h3>Energy Alignment</h3><p>Raise your vibration to attract what you desire.</p></div>
+        <div class="learn-card"><i class="fas fa-heart"></i><h3>Emotional Mastery</h3><p>Manage emotions to stay calm and focused.</p></div>
+        <div class="learn-card"><i class="fas fa-rocket"></i><h3>Goal Manifestation Plan</h3><p>Create a clear 30-day manifestation roadmap.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="benefits-modern">
+    <div class="container">
+      <h2 class="section-title">✨ Benefits of Learning or 1-on-1 Consultation</h2>
+      <p class="subtitle">Discover how mastering the Law of Attraction can completely transform your life!</p>
+      <div class="benefits-grid">
+        <div class="benefit-box">
+          <div class="icon-wrap"><i class="fas fa-brain"></i></div>
+          <h3>Crystal Clear Clarity</h3>
+          <p>Gain mental clarity, focus, and confidence about your goals and direction in life.</p>
+        </div>
+        <div class="benefit-box">
+          <div class="icon-wrap"><i class="fas fa-heart"></i></div>
+          <h3>Peace & Self-Love</h3>
+          <p>Let go of negativity, build emotional balance, and attract inner peace naturally.</p>
+        </div>
+        <div class="benefit-box">
+          <div class="icon-wrap"><i class="fas fa-coins"></i></div>
+          <h3>Financial Abundance</h3>
+          <p>Shift your energy to attract new income sources, opportunities, and prosperity.</p>
+        </div>
+        <div class="benefit-box">
+          <div class="icon-wrap"><i class="fas fa-users"></i></div>
+          <h3>Beautiful Relationships</h3>
+          <p>Improve love, family, and work relationships by changing your energetic vibration.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="story">
+    <div class="container">
+      <h2>My Transformation Story</h2>
+      <p>Years ago, I was lost, anxious, and financially stuck. When I learned how to shift my vibration and align with universal energy, everything changed — my career, my relationships, and my peace of mind. Now, I help others do the same. If I can do it, so can you!</p>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <div class="container">
+      <h2>Real Transformations</h2>
+      <div class="testimonial-grid">
+        <div class="testimonial"><img src="https://images.unsplash.com/photo-1603415526960-f8f0a3fdbd9c?auto=format&fit=crop&w=200&q=60" alt=""><strong>Priya Mehta</strong><p>"After one session, I manifested the job I dreamed of. The clarity and positivity are unmatched."</p></div>
+        <div class="testimonial"><img src="https://images.unsplash.com/photo-1595152772835-219674b2a8a6?auto=format&fit=crop&w=200&q=60" alt=""><strong>Rahul Sharma</strong><p>"Within weeks, I attracted new income sources. This really works if you stay consistent!"</p></div>
+        <div class="testimonial"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=60" alt=""><strong>Ananya Singh</strong><p>"I learned to let go of fear and attract the relationship I wanted. Truly life-changing."</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="comparison">
+    <div class="container">
+      <h2 class="section-title">✨ With Personal LOA Consultation vs Without Manifestation Practice</h2>
+      <p class="subtitle">See the difference a 1-on-1 personalized session can make in your life.</p>
+      <div class="compare-grid">
+        <div class="compare-box with-loa">
+          <h3><i class="fas fa-sun"></i> With Law of Attraction Guidance</h3>
+          <ul>
+            <li><i class="fas fa-check-circle"></i> Clear goals and focused direction</li>
+            <li><i class="fas fa-check-circle"></i> Positive mindset & high energy vibration</li>
+            <li><i class="fas fa-check-circle"></i> Improved confidence and decision making</li>
+            <li><i class="fas fa-check-circle"></i> Attract opportunities effortlessly</li>
+            <li><i class="fas fa-check-circle"></i> Peace, balance, and abundance in all areas</li>
+          </ul>
+        </div>
+        <div class="compare-box without-loa">
+          <h3><i class="fas fa-cloud"></i> Without Manifestation Practice</h3>
+          <ul>
+            <li><i class="fas fa-times-circle"></i> Confusion & unclear life goals</li>
+            <li><i class="fas fa-times-circle"></i> Negative thoughts, stress & self-doubt</li>
+            <li><i class="fas fa-times-circle"></i> Missed opportunities & procrastination</li>
+            <li><i class="fas fa-times-circle"></i> Financial and emotional instability</li>
+            <li><i class="fas fa-times-circle"></i> Constant overthinking & anxiety</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pricing">
+    <div class="container">
+      <h2>Book Your Personalized Session</h2>
+      <div class="price-box">
+        <div class="price-amount">₹999/-</div>
+        <p>90-Minute Personalized Consultation</p>
+        <div class="guarantee">💰 100% Money-Back if not complete Session<br>🔒 Secure Payment • Verified Coach</div>
+        <div class="secure-icons">
+          <img src="https://www.logo.wine/a/logo/PhonePe/PhonePe-Logo.wine.svg">
+          <img src="https://www.logo.wine/a/logo/Google_Pay/Google_Pay-Logo.wine.svg">
+          <img src="https://www.logo.wine/a/logo/Unified_Payments_Interface/Unified_Payments_Interface-Logo.wine.svg">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC0XLrdtu7NipygK1MmMrAifChXHGjiRHSyQ&s">
+        </div>
+        <button class="btn btn-primary" onclick="window.open('https://wa.me/919999999999?text=Hi! I want to book my 1-on-1 LOA session now!')">Book Now</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="bonus-section">
+    <div class="container">
+      <h2 class="bonus-title">🎁 Exclusive Bonuses When You Join Today</h2>
+      <p class="bonus-subtitle">You don't just get 1-on-1 coaching — you get access to a complete transformation system.</p>
+      <div class="bonus-grid">
+        <div class="bonus-card">
+          <div class="icon-wrap"><i class="fas fa-hands-helping"></i></div>
+          <h3>Lifetime Support</h3>
+          <p>Get lifetime email & WhatsApp support from your mentor for guidance and updates.</p>
+        </div>
+        <div class="bonus-card">
+          <div class="icon-wrap"><i class="fas fa-users"></i></div>
+          <h3>Private LOA Community</h3>
+          <p>Join our private WhatsApp & Telegram groups to connect with manifestors like you.</p>
+        </div>
+        <div class="bonus-card">
+          <div class="icon-wrap"><i class="fas fa-book"></i></div>
+          <h3>Bonus eBooks & PDF Guides</h3>
+          <p>Download practical LOA workbooks, affirmation journals & manifestation checklists.</p>
+        </div>
+        <div class="bonus-card">
+          <div class="icon-wrap"><i class="fas fa-gift"></i></div>
+          <h3>Special Product Offers</h3>
+          <p>Exclusive discounts on future workshops, digital products & advanced courses.</p>
+        </div>
+        <div class="bonus-card">
+          <div class="icon-wrap"><i class="fas fa-certificate"></i></div>
+          <h3>Completion Certificate</h3>
+          <p>Receive a certified digital badge & certificate after finishing your 1-on-1 session.</p>
+        </div>
+        <div class="bonus-card">
+          <div class="icon-wrap"><i class="fas fa-star"></i></div>
+          <h3>Many More Hidden Bonuses</h3>
+          <p>Surprise meditation audios, free energy-clearing tools, and future upgrades!</p>
+        </div>
+      </div>
+      <div class="bonus-cta">
+        <h3>🔥 Total Bonus Value: ₹7,999 — Yours Free When You Book Now!</h3>
+        <button class="bonus-btn" onclick="window.open('https://wa.me/919999999999?text=I want to grab my LOA bonuses!')">Claim Your Free Bonuses 🎉</button>
+      </div>
+    </div>
+  </section>
+
+<section class="loa-hero-animated">
+  <div class="hero-overlay"></div>
+  <div class="hero-text-container">
+    <h1 class="fade-in">If You’ve Been Feeling Stuck For Too Long,<br>It’s Not A Coincidence.</h1>
+    <p class="fade-in-delay">
+      It’s a sign that it’s time to understand what’s really going on — and finally shift the direction of your life using the <strong>Law of Attraction.</strong>
+    </p>
+    <button class="hero-btn fade-in-btn" onclick="window.open('https://wa.me/919999999999?text=I want to book my Law of Attraction consultation!')">
+      BOOK YOUR CALL NOW
+    </button>
+  </div>
+</section>
+
+  <div class="fixed-cta">
+    <span>✨ Learn Law of Attraction 1:1 – Only ₹999</span>
+    <button onclick="window.open('https://wa.me/919999999999?text=I want to book my LOA 1-on-1 session!')">Book Now</button>
+  </div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded",()=>{
+      const offerBar=document.querySelector(".offer-bar");
+      let mins=15,secs=0;
+      setInterval(()=>{
+        if(secs===0){secs=59;mins--;}
+        else secs--;
+        if(mins<0){offerBar.innerText="⏰ Offer Expired! New Slots Opening Soon";return;}
+        offerBar.innerText=`🔥 Limited-Time Offer: ₹999 Only – Ends in ${mins}m ${secs}s!`;
+      },1000);
+    });
+
+    const canvas = document.getElementById("energyCanvas");
+    const ctx = canvas.getContext("2d");
+    let particlesArray;
+
+    function initCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+
+    window.addEventListener("resize", initCanvas);
+    initCanvas();
+
+    class Particle {
+      constructor(x, y, size, speedX, speedY) {
+        this.x = x;
+        this.y = y;
+        this.size = size;
+        this.speedX = speedX;
+        this.speedY = speedY;
+      }
+      update() {
+        this.x += this.speedX;
+        this.y += this.speedY;
+        if (this.x < 0 || this.x > canvas.width) this.speedX *= -1;
+        if (this.y < 0 || this.y > canvas.height) this.speedY *= -1;
+      }
+      draw() {
+        ctx.fillStyle = "rgba(255, 200, 200, 0.8)";
+        ctx.shadowBlur = 20;
+        ctx.shadowColor = "#ffb3b3";
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+
+    function initParticles() {
+      particlesArray = [];
+      const count = Math.floor((canvas.width * canvas.height) / 18000);
+      for (let i = 0; i < count; i++) {
+        const size = Math.random() * 2 + 1;
+        const x = Math.random() * canvas.width;
+        const y = Math.random() * canvas.height;
+        const speedX = (Math.random() - 0.5) * 0.8;
+        const speedY = (Math.random() - 0.5) * 0.8;
+        particlesArray.push(new Particle(x, y, size, speedX, speedY));
+      }
+    }
+
+    function animateParticles() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      particlesArray.forEach(p => {
+        p.update();
+        p.draw();
+      });
+      requestAnimationFrame(animateParticles);
+    }
+
+    initParticles();
+    animateParticles();
+  </script>
+</body>
+</html>
+

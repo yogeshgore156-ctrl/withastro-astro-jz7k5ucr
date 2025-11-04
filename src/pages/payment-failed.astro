@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Failed - Please Try Again</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #F9FAFB 0%, #FFFFFF 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .content-wrapper {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .logo {
+            width: 200px;
+            height: auto;
+            margin-bottom: 32px;
+            filter: drop-shadow(0 2px 8px rgba(0,0,0,0.08));
+        }
+
+        .error-card {
+            background: #FFFFFF;
+            border-radius: 24px;
+            padding: 48px 32px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+            max-width: 580px;
+            width: 100%;
+            text-align: center;
+            animation: fadeInUp 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55) forwards;
+        }
+
+        @keyframes fadeInUp {
+            0% {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .error-icon-container {
+            width: 160px;
+            height: 160px;
+            background: #EF4444;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 40px;
+            position: relative;
+            animation: fadeInScale 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55) forwards;
+        }
+
+        @keyframes fadeInScale {
+            0% {
+                opacity: 0;
+                transform: scale(0);
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .error-icon-container i {
+            color: white;
+            font-size: 80px;
+        }
+
+        .error-heading {
+            font-family: 'Playfair Display', serif;
+            font-size: 40px;
+            font-weight: 700;
+            color: #EF4444;
+            letter-spacing: 0.5px;
+            margin-bottom: 32px;
+            animation: fadeIn 0.8s ease-out 0.6s backwards;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .error-text {
+            font-size: 18px;
+            color: #1F2937;
+            line-height: 1.6;
+            margin-bottom: 24px;
+            animation: fadeIn 0.8s ease-out 0.8s backwards;
+        }
+
+        .error-details {
+            background: #FEF2F2;
+            border-left: 4px solid #EF4444;
+            padding: 16px;
+            border-radius: 8px;
+            margin-bottom: 32px;
+            text-align: left;
+            font-size: 14px;
+            color: #7F1D1D;
+            animation: fadeIn 0.8s ease-out 1s backwards;
+        }
+
+        .button-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            animation: fadeIn 0.8s ease-out 1.2s backwards;
+        }
+
+        .retry-button {
+            width: 100%;
+            height: 68px;
+            background: #F4A261;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-family: 'Inter', sans-serif;
+            font-size: 19px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+            cursor: pointer;
+            transition: all 0.2s ease-in-out;
+        }
+
+        .retry-button:hover {
+            transform: scale(1.02);
+            box-shadow: 0 6px 20px rgba(244, 162, 97, 0.3);
+            background: #F39C4F;
+        }
+
+        .retry-button:active {
+            transform: scale(0.98);
+        }
+
+        .back-button {
+            width: 100%;
+            height: 68px;
+            background: #E5E7EB;
+            color: #1F2937;
+            border: none;
+            border-radius: 8px;
+            font-family: 'Inter', sans-serif;
+            font-size: 19px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+            cursor: pointer;
+            transition: all 0.2s ease-in-out;
+        }
+
+        .back-button:hover {
+            background: #D1D5DB;
+            transform: scale(1.02);
+        }
+
+        .helper-text {
+            margin-top: 24px;
+            font-size: 14px;
+            color: #6B7280;
+            animation: fadeIn 0.8s ease-out 1.4s backwards;
+        }
+
+        @media (max-width: 768px) {
+            .logo {
+                width: 180px;
+                margin-bottom: 24px;
+            }
+
+            .error-card {
+                padding: 40px 24px;
+            }
+
+            .error-icon-container {
+                width: 140px;
+                height: 140px;
+                margin-bottom: 32px;
+            }
+
+            .error-icon-container i {
+                font-size: 70px;
+            }
+
+            .error-heading {
+                font-size: 32px;
+                margin-bottom: 24px;
+            }
+
+            .error-text {
+                font-size: 16px;
+                margin-bottom: 20px;
+            }
+
+            .retry-button,
+            .back-button {
+                height: 64px;
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="content-wrapper">
+        <img src="https://i.ibb.co/HT5mvcFF/Elegant-Golden-Script-Logo-removebg-preview.png" alt="YogeshGore" class="logo">
+
+        <div class="error-card">
+            <div class="error-icon-container">
+                <i class="fas fa-times-circle"></i>
+            </div>
+
+            <h1 class="error-heading">Payment Failed</h1>
+
+            <p class="error-text">Unfortunately, your payment could not be processed. Please try again or contact our support team.</p>
+
+            <div class="error-details" id="errorDetails">
+                <strong>Error Details:</strong><br>
+                <span id="errorMessage">Unable to complete the transaction. Please check your payment details and try again.</span>
+            </div>
+
+            <div class="button-group">
+                <button class="retry-button" onclick="retryPayment()">
+                    <i class="fas fa-redo"></i>
+                    Try Payment Again
+                </button>
+                <button class="back-button" onclick="goBack()">
+                    <i class="fas fa-arrow-left"></i>
+                    Back to Booking
+                </button>
+            </div>
+
+            <p class="helper-text">If you continue to experience issues, please contact us via WhatsApp: +919999999999</p>
+        </div>
+    </div>
+
+    <script>
+        function retryPayment() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const orderId = urlParams.get('order_id');
+            window.location.href = '/book?retry=' + (orderId || '');
+        }
+
+        function goBack() {
+            window.location.href = '/book';
+        }
+
+        // Display error message if provided
+        document.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const error = urlParams.get('error');
+            const errorMessage = document.getElementById('errorMessage');
+
+            if (error) {
+                const errorMap = {
+                    'cancelled': 'Payment was cancelled by the user.',
+                    'timeout': 'Payment session timed out. Please try again.',
+                    'invalid': 'Invalid payment details provided.',
+                    'declined': 'Your payment was declined. Please check your card details.',
+                    'network': 'Network error occurred. Please check your connection and try again.'
+                };
+
+                errorMessage.textContent = errorMap[error] || decodeURIComponent(error);
+            }
+        });
+    </script>
+</body>
+</html>

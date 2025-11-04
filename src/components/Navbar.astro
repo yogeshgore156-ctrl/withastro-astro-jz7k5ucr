@@ -1,0 +1,118 @@
+---
+// Add client-side script for hamburger menu
+---
+<nav>
+  <div class="logo">YG</div>
+  <button class="mobile-menu-toggle" aria-label="Toggle menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+  <ul class="nav-menu">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#webinars">Webinars</a></li>
+    <li><a href="#coaching">1-on-1 Coaching</a></li>
+    <li><a href="#courses">Meditation Courses</a></li>
+    <li><a href="#testimonials">Success Stories</a></li>
+    <li><a href="#contact" class="nav-cta">Free Webinar</a></li>
+  </ul>
+</nav>
+
+<script>
+  // Hamburger menu toggle
+  const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
+  const navMenu = document.querySelector('.nav-menu');
+  
+  if (mobileMenuToggle && navMenu) {
+    mobileMenuToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+      mobileMenuToggle.classList.toggle('active');
+    });
+
+    // Close menu when clicking on a link
+    const navLinks = document.querySelectorAll('.nav-menu a');
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('active');
+        mobileMenuToggle.classList.remove('active');
+      });
+    });
+  }
+</script>
+
+<style>
+  .mobile-menu-toggle {
+    display: none;
+    flex-direction: column;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    z-index: 1001;
+  }
+
+  .mobile-menu-toggle span {
+    display: block;
+    width: 30px;
+    height: 3px;
+    background: #FFD700;
+    margin: 5px 0;
+    transition: all 0.3s ease;
+    border-radius: 3px;
+  }
+
+  .mobile-menu-toggle.active span:nth-child(1) {
+    transform: rotate(45deg) translate(8px, 8px);
+  }
+
+  .mobile-menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .mobile-menu-toggle.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(8px, -8px);
+  }
+
+  @media (max-width: 768px) {
+    .mobile-menu-toggle {
+      display: flex;
+    }
+
+    .nav-menu {
+      position: fixed;
+      top: 80px;
+      left: -100%;
+      width: 100%;
+      height: calc(100vh - 80px);
+      background: linear-gradient(135deg, #4A2C7D 0%, #6B46C1 100%);
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+      padding-top: 40px;
+      transition: left 0.3s ease;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .nav-menu.active {
+      left: 0;
+    }
+
+    .nav-menu li {
+      margin: 20px 0;
+    }
+
+    .nav-menu a {
+      font-size: 20px;
+      padding: 15px 30px;
+      display: block;
+      width: 100%;
+      text-align: center;
+    }
+
+    .nav-cta {
+      width: auto !important;
+      margin: 20px auto;
+    }
+  }
+</style>
